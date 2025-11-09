@@ -1,0 +1,2 @@
+# Seviyorum-seni-
+Özür dilerim 
